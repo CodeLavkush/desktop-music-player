@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Cozy Player</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <div class="player">
+    <div class="banner">
+      <img id="banner-img" src="./assets/banner.jpg" alt="banner">
+      <div class="controls">
+        <button id="prev">⏮</button>
+        <button id="play">▶</button>
+        <button id="next">⏭</button>
+      </div>
+    </div>
+    <p id="song-name"></p>
+
+    <audio id="audio"></audio>
+
+    <div class="progress-container">
+      <input type="range" id="progress" value="0" />
+    </div>
+  </div>
+
+  <script type="module" src="script.js"></script>
+</body>
+
+</html>
